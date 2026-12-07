@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized dress silhouette with editorial diamond collar & AI sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24c3.5,0 6.2,2.4 6.2,5.6c0,2.2 -1.3,3.8 -3.2,4.7l-1.3,2.2l11.5,7.4l4.8,6.6l-7.2,5.2l-2.6,-3.6L61,60l11,22H36l11,-22l-1.2,-7.9l-2.6,3.6L36,50.5l4.8,-6.6l11.5,-7.4l-1.3,-2.2c-1.9,-0.9 -3.2,-2.5 -3.2,-4.7C47.8,26.4 50.5,24 54,24z" />
+    <path
+        android:fillColor="#FCE4EC"
+        android:pathData="M78,24l2.4,6.4L86.8,32.8l-6.4,2.4L78,41.6l-2.4,-6.4l-6.4,-2.4l6.4,-2.4z" />
+</vector>
